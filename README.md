@@ -38,10 +38,7 @@ On Windows PowerShell, the same commands work. The program creates `data/product
 3. Open this entire folder (`SmartInventoryPBL`) in VS Code.
 4. Open `src/SmartInventorySystem.java` and click **Run** above `main`, or use the terminal commands above.
 
-## Sample data (optional)
+## Sample data 
 Choose **1. Add Product** in the running application and enter your own product details. The program starts with an empty inventory so that your demonstration data is genuinely entered through the application.
 
-## GitHub
-Create a new public repository on GitHub, for example `smart-inventory-management-system`. Upload the contents of this folder (README.md, `src/`, and `data/`). Do not upload compiled `.class` files or your personal IDE settings.
 
-This is a Java console application. GitHub stores and versions the source code; GitHub Pages cannot run a Java console program as a live website. To demonstrate it, run it locally in VS Code/IntelliJ/Eclipse or from a terminal. A hosted web version would require a separate web application and hosting setup.
